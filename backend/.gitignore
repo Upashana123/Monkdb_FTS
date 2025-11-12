@@ -1,0 +1,81 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.py.class
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environment folders
+venv/
+env/
+.venv/
+
+# IDE and editor folders
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+
+# Environment and configuration files
+.env
+.env.*
+*.secret
+*.config
+config.json
+
+# Database and credentials
+*.db
+*.sqlite3
+*.sql
+*.dump
+
+# OS specific
+ehthumbs.db
+Icon?
+
+# Flask / Coverage
+instance/
+*.pid
+*.cover
+.coverage
+htmlcov/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# pyproject/build artifacts
+.eggs/
+MANIFEST
+
+# Compiled shared objects
+*.so
+
+# VSCode settings
+.vscode/
+
+# Byte-compiled / optimized / DLL files
+*.dll
+*.o
+*.a
+*.out
+*.obj
+
+# macOS metadata
+.AppleDouble
+.LSOverride
+
+# PostgreSQL socket file directory (if any local temp)
+postgresql_data/

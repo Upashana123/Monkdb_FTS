@@ -139,3 +139,14 @@ Example JSON output:
 ✅ Summary
 
 You now have a fast, production-ready resume search engine powered by MonkDB Full-Text Search and a simple Flask backend.
+
+🧠 Credits
+
+Project Author: Upashana Chatterjee
+
+Database: MonkDB 2025.3.1
+Embedding Model: all-MiniLM-L6-v2 (Sentence Transformers)
+
+🧾 License
+
+Released under the MIT License — free for personal, educational, and research use.

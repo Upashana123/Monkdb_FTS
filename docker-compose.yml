@@ -1,0 +1,9 @@
+services:
+  monkdb:
+    image: dev150900/docker-dev-monk:v1
+    container_name: monkdb
+    environment:
+      - MONK_LICENSE=trial
+    ports:
+      - "5432:5432"
+    restart: unless-stopped
